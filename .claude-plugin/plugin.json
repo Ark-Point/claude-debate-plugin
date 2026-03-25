@@ -1,0 +1,9 @@
+{
+  "name": "debate",
+  "description": "Turn-based expert debate sessions. Two AI experts argue, rebut, and counter-rebut on any topic — you watch the process unfold.",
+  "version": "1.0.0",
+  "author": {
+    "name": "HS Lee",
+    "url": "https://github.com/Ark-Point"
+  }
+}
